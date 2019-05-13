@@ -26,7 +26,7 @@ import CodeEditor, { DataDrivenFormCodeEditor } from '/app/javascript/components
 |name|type|default|required|description|
 |-|-|-|-|-|
 |value|`string`|`undefined`|`true`|value of editor|
-|onBeforeChange| `func: (editor, data, value) => void`|`undefined`|`true`|function that handles value changes|
+|onBeforeChange| `func:(editor,data,value)=>void`|`undefined`|`true`|function that handles value changes|
 |mode|`on of ["yaml", "json"]`|`yaml`|`false`|Language mode for code editor. Changes code highlight and validation later|
 |modes|`Array of strings`|`undefined`|`false`|If specified adds radio buttons which will allow you to change between modes. If a prop `mode` is specified it will be picked as initial language mode|
 |hasError|`bool`|`false`|`false`|If true changes styling of the editor to represent error state.|
