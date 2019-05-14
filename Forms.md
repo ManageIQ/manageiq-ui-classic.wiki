@@ -13,6 +13,7 @@ Form checklist
 - [ ] need a detailed description? add a popover icon next to the label
 - [ ] when to show an error message? when the field loses focus
 - [ ] vertical or horizontal? go with vertical as it's easier to scan and complete
+- [ ] what is the width of the form? wrap it in bootstrap container (not fluid container)
 
 
 # Cloud Network
