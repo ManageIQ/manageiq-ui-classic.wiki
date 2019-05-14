@@ -2,7 +2,7 @@ Information about forms in ManageIQ.
 
 # Design guidelines
 
-
+obrazek sem
 
 Here are the guidelines for the consistent user experience of form fields. 
 - For long forms, we recommend using a vertical layout.
@@ -10,10 +10,10 @@ Here are the guidelines for the consistent user experience of form fields.
 
 Form checklist
 - [ ] is it a required form? use *
-- [ ] do you have correct helper text? Ex.
-- [ ]
-- [ ]
-- [ ]
+- [ ] do you have correct helper text? provide a correct format Ex. Incorrect syntax used. Example: smtp.mailserver.com
+- [ ] need a detailed description? add a popover icon next to the label
+- [ ] when to show an error message? when the field loses focus
+- [ ] vertical or horizontal? go with vertical as it's easier to scan and complete
 
 
 # Cloud Network
