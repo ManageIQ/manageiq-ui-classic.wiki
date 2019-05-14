@@ -1,3 +1,8 @@
+This describes an old version of forms, for current forms, go to [Forms](Forms).
+For other kinds of forms, go to [Forms (kinds)](Forms-(kinds))
+
+---
+
 (TODO: similar style to the rest) (currently just taken from https://github.com/ManageIQ/guides/pull/267)
 
 ### Stage 2 - Angular conversion from before 1.5
