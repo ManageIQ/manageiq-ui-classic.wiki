@@ -1,4 +1,4 @@
-Information about forms in ManageIQ.
+Information about current forms in ManageIQ. For other (deprecated) kinds of forms, go to [Forms (kinds)](Forms-(kinds)).
 
 ## Design Guidelines
 ![forms](https://user-images.githubusercontent.com/22619452/57686833-974b8380-763a-11e9-95f3-4b0de5eb5e79.png)
