@@ -15,6 +15,54 @@ Form checklist
 - [ ] vertical or horizontal? go with vertical as it's easier to scan and complete
 - [ ] what is the width of the form? wrap it in bootstrap container (not fluid container)
 
+## Migration
+
+
+### First step - template
+- use Data driven forms if possible
+  - forms prepared to match all properties listed above
+- use form container with class `container` to avoid endless fields expanding
+  - will require small override of pf class. Use `max-width` instead of `width`. MIQ layout does have some additional spacing that causes overflow on small devices.
+  - form container width will stop expanding so there won't be extremely large inputs
+
+```html
+<div class="container">
+  <form>
+    ....
+  </form>
+</div>
+```
+- form field layout
+  - All text field should be 100% width of its parent container.
+  - Form groups should follow vertical layout.
+  - Data driven forms enforce this.
+  - Only exception is check box group with only one option. It should be replaced with switches or stay horizontal.
+  - old haml forms should be migrated to following:
+    - replacing div with `.form-horizontal` class with normal form tag
+    - remove `col-md` classes from labels, inputs and help blocks
+    - remove `.form-horizontal` div container
+
+```haml
+# before
+.form-horizontal
+  %div
+    .form-group{...}
+        %label.col-md-2.control-label{...}
+          = _('Name')
+        .col-md-8
+          %input.form-control{...}
+          %span.help-block{...}
+
+# after
+%form
+  .form-group{...}
+    %label.control-label
+      = _('Name')
+    %input.form-control{...}
+    %span.help-block{...}
+```
+
+### Second step - validation
 
 # Cloud Network
 
