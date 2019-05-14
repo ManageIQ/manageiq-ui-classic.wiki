@@ -471,3 +471,11 @@ EDIT: oh, and remove ng-controller from the template too
 Also, that miqAjaxButton is an anti-pattern now, with angular components, you should no longer rely on the server generating javascript to redirect you/show a flash message/whatever... instead, you should be using render :json => ... in ruby, and read that json in JS to do the right thing.
 
 (But, it's not miqAjaxButton(url, true) which is the worst, so.. if the server-side logic to do that is not trivial, feel free to ignore this bit for now.)
+
+(
+TODO all angular stages:
+
+with $scope - angular pre-1.5, traditionally json, sometimes not and jquery
+controllerAs - clearer boundaries between controllers
+components - components, json, paramaters via component args
+)
