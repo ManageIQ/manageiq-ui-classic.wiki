@@ -4,22 +4,8 @@ For other kinds of forms, go to [Forms (kinds)](Forms-(kinds))
 ---
 
 (TODO: similar style to the rest)
-(currently just taken from https://github.com/ManageIQ/guides/blob/master/ui/forms.md)
-
-## Forms
-
-This attempts to document the state of forms in ui-classic, including all the stages of conversion, from pure rails to Angular.
-
-Each stage's description should contain:
-
-  * the main characteristics of such a form with pointers where to look
-  * the list of actions involved during the form's lifecycle
-  * a code example of a minimal form with
-    * one text input validated for length
-    * one select, the choice in which updates a useless message div
-    * the default form buttons
-  * a recommended migration path
-
+(currently just taken from https://github.com/ManageIQ/guides/blob/master/ui/forms.md , without the intro and the angular bits)
+(TODO2: replace the forms guide with this wiki)
 
 ### Stage 1 - the Rails way
 
@@ -240,21 +226,18 @@ end
 A recommended migration from here is to go to the newest version which already exists:
 
   * don't want to reimplement the wheel together with the migration
-  * but this involves a rewrite of most of actual code involved (ruby to js) so it does not make sense to rewrite to the oldest angular form
+  * but this involves a rewrite of most of actual code involved (ruby to js), so no sense in going step by step
 
 The idea is to:
 
-  * stop the view from having anything to do with actual form state:
-    * it should render to the full html of all the bits of the form that can exist
-      * the view should live under `app/views/static/` - rendered server-side, with i18n, but without any form state
-    * conditional visibility should be achived via Angular directives
+  * stop the view from having anything to do with actual form state
   * provide a data-only JSON endpoint to query for the object's data
     * unless such already exists in the API or is not special enough not to try to implement there instead (these are often needed, but always create tech debt)
-  * write an angular component which:
+  * write a current form component which:
     * takes an id parameter (empty when new)
     * queries the server for the data (if editing)
       * later this will be done in the router
-    * keeps all the form state in it's model object
+    * keeps all the form state in its model object
     * does all the validation that makes sense
     * submits that object on save
     * doesn't talk to the server unless it has to
