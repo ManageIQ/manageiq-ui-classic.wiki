@@ -3,6 +3,19 @@ Information about forms in ManageIQ.
 # Design guidelines
 
 
+
+Here are the guidelines for the consistent user experience of form fields. 
+- For long forms, we recommend using a vertical layout.
+- these are PatternFly patterns: [top aligned labels](https://www.patternfly.org/pattern-library/forms-and-controls/field-labeling/), [error field](https://www.patternfly.org/pattern-library/forms-and-controls/errors-and-validation/)
+
+Form checklist
+- [ ] is it a required form? use *
+- [ ] do you have correct helper text? Ex.
+- [ ]
+- [ ]
+- [ ]
+
+
 # Cloud Network
 
  `Networks` > `Networks` > `Configuration` > `Add a new Cloud Network` 
