@@ -4,7 +4,7 @@ Information about forms in ManageIQ.
 ![forms](https://user-images.githubusercontent.com/22619452/57686833-974b8380-763a-11e9-95f3-4b0de5eb5e79.png)
 
 
-Here are the guidelines for the consistent user experience of form fields. 
+Here are the guidelines for the consistent user experience of form fields derived from PatternFly. 
 - these are PatternFly patterns: [top aligned labels](https://www.patternfly.org/pattern-library/forms-and-controls/field-labeling/), [error field](https://www.patternfly.org/pattern-library/forms-and-controls/errors-and-validation/)
 
 Form checklist
