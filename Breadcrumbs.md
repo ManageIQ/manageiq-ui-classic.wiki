@@ -1,4 +1,4 @@
-Breadcrumbs show hierarchical way to the current page, not a history of user. Its logic is more clear and most of it is only in one Mixin, not scattered throughout the code.
+Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. Its logic is more clear and most of it is only in one Mixin, not scattered throughout the code.
 
 ##### Table of Contents  
 * [Design](#design)
@@ -6,12 +6,14 @@ Breadcrumbs show hierarchical way to the current page, not a history of user. It
   * [Non-explorer screens](#non-explorer-screens)
 * [Usage](#usage)
 
-### Design
-
+### [Design](https://www.patternfly.org/pattern-library/navigation/breadcrumbs/)
+- this design follows [Patternfly guidelines](https://www.patternfly.org/pattern-library/navigation/breadcrumbs/)
 - First, show the path from the navigation (E.g.: Compute > Infrastructure > Providers)
 - Only breadcrumbs which lead somewhere should be clickable (last breadcrumb in the menu, etc.)
-- Show header in the breadcrumb as the last breadcrumb
-- Consistent position across all screens
+- The end of the breadcrumb string should represent the page a user is currently viewing
+- When using breadcrumbs, be sure to include them on every page throughout the application.
+  - Exception: when content is shown on in a separate window without navigation (ex. reports), breadcrumbs are not required
+
 
 ![Screenshot from 2019-05-13 10-30-22](https://user-images.githubusercontent.com/32869456/57608802-f1324780-756d-11e9-83cf-2fd12360358c.png)
 
