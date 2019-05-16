@@ -18,85 +18,65 @@ Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. I
 ![breadcrumbs](https://user-images.githubusercontent.com/36040135/57836403-e6bbbc00-77c0-11e9-8f13-26b1dbef2633.png)
 
 ### Examples
-##### 1)Explorer screens
+#### 1) Explorer screens
 
 - Show the tree path in the breadcrumbs includes accordion header
 
+	**Default**
+
+	![Screenshot from 2019-05-13 10-30-38](https://user-images.githubusercontent.com/32869456/57608816-fa231900-756d-11e9-8b2c-fd4949dad6d5.png)
+
+	**Detail**
+
+	![Screenshot from 2019-05-13 11-01-49](https://user-images.githubusercontent.com/32869456/57609122-8d5c4e80-756e-11e9-8916-9d0c9d6ae3e0.png)
+
+	**Detail action**
+
+	![Screenshot from 2019-05-13 10-31-16](https://user-images.githubusercontent.com/32869456/57608828-014a2700-756e-11e9-8166-8138cb4bb531.png)
+
+	**Action**
+
+	![Screenshot from 2019-05-13 11-02-40](https://user-images.githubusercontent.com/32869456/57609192-ac5ae080-756e-11e9-89a4-9da38e9daae7.png)
+
+
+	**Tagging/Ownership/etc.**
+	- Show the item breadcrumb only when there is only one item
+
+	One item
+
+	![Screenshot from 2019-05-13 11-04-37](https://user-images.githubusercontent.com/32869456/57609450-3440ea80-756f-11e9-80fb-aade39dc498b.png)
+
+
+	More items
+
+	![Screenshot from 2019-05-13 11-05-41](https://user-images.githubusercontent.com/32869456/57609454-386d0800-756f-11e9-9e7f-18e89022712c.png)
+
+
+
+	**Ancestry**
+
+	![image](https://user-images.githubusercontent.com/32869456/56895268-e6b18180-6a88-11e9-8d7b-12ffbb3f889d.png)
+
+	- only Services. Services are missing hiearchy in the tree (because of performance). 
+
+	**Filters**
+
+	- are not a part of the hiearchy
+
+	![Screenshot from 2019-05-13 11-05-56](https://user-images.githubusercontent.com/32869456/57609432-2b501900-756f-11e9-8d01-f88a0d0dc3ec.png)
+
+
+#### 2) Non-explorer screens
+
 **Default**
-
-![Screenshot from 2019-05-13 10-30-38](https://user-images.githubusercontent.com/32869456/57608816-fa231900-756d-11e9-8b2c-fd4949dad6d5.png)
-
-**Detail**
-
-![Screenshot from 2019-05-13 11-01-49](https://user-images.githubusercontent.com/32869456/57609122-8d5c4e80-756e-11e9-8916-9d0c9d6ae3e0.png)
-
-**Detail action**
-
-![Screenshot from 2019-05-13 10-31-16](https://user-images.githubusercontent.com/32869456/57608828-014a2700-756e-11e9-8166-8138cb4bb531.png)
-
-**Action**
-
-![Screenshot from 2019-05-13 11-02-40](https://user-images.githubusercontent.com/32869456/57609192-ac5ae080-756e-11e9-89a4-9da38e9daae7.png)
-
-
-**Tagging/Ownership/etc.**
-- Show the item breadcrumb only when there is only one item
-
-One item
-
-![Screenshot from 2019-05-13 11-04-37](https://user-images.githubusercontent.com/32869456/57609450-3440ea80-756f-11e9-80fb-aade39dc498b.png)
-
-
-More items
-
-![Screenshot from 2019-05-13 11-05-41](https://user-images.githubusercontent.com/32869456/57609454-386d0800-756f-11e9-9e7f-18e89022712c.png)
-
-
-
-**Ancestry**
-
-![image](https://user-images.githubusercontent.com/32869456/56895268-e6b18180-6a88-11e9-8d7b-12ffbb3f889d.png)
-
-- only Services. Services are missing hiearchy in the tree (because of performance). 
-
-*** Filters**
-
-- are not a part of the hiearchy
-
-![Screenshot from 2019-05-13 11-05-56](https://user-images.githubusercontent.com/32869456/57609432-2b501900-756f-11e9-8d01-f88a0d0dc3ec.png)
-
-
-##### 2) Non-explorer screens
-
-**Default**
-
+	
 ![Screenshot from 2019-05-13 10-32-02](https://user-images.githubusercontent.com/32869456/57608877-2048b900-756e-11e9-970c-e2909e059098.png)
 
 - There could be different header on the landing page, should be included in the menu part (however two controllers are using dynamic headers: hosts, clusters.)
 
 **Detail**
+![Screenshot from 2019-05-16 10-20-57](https://user-images.githubusercontent.com/32869456/57838108-6303ce80-77c4-11e9-9193-5f7fc8b4f919.png)
 
-![Screenshot from 2019-05-13 10-32-19](https://user-images.githubusercontent.com/32869456/57608916-2c347b00-756e-11e9-9beb-36430a259cba.png)
-
-- Instead of the header show item breadcrumb
-
-When wrong
-`...Menu Breadcrumbs` > **`Item`** > _`Header`_
-Compute > Infrastructure > Providers > **HyperV** > _HyperV (Summary)_
-
-When right
-`...Menu Breadcrumbs` > **`Item`** 
-Compute > Infrastructure > Providers > **HyperV**
-
-_Why not use a header instead of a item?_
-This is because of nesting. The header part is lost when a user clicks on some action and so the breadcrumbs would change from:
-
-`Compute > Infrastructure > Providers > Infrastructure Providers > HyperV (Summary)`
-
-to:
-
-`Compute > Infrastructure > Providers > Infrastructure Providers > HyperV > Edit Infrastructure Providers 'HyperV'`
- 
 **Detail Action/Action**
 
 ![Screenshot from 2019-05-13 10-32-28](https://user-images.githubusercontent.com/32869456/57608937-39516a00-756e-11e9-80b6-d7648e85e7e4.png)
