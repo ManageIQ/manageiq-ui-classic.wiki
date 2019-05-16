@@ -15,9 +15,10 @@ Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. I
   - Exception: when content is shown on in a separate window without navigation (ex. reports), breadcrumbs are not required
 
 
-![Screenshot from 2019-05-13 10-30-22](https://user-images.githubusercontent.com/32869456/57608802-f1324780-756d-11e9-83cf-2fd12360358c.png)
+![breadcrumbs](https://user-images.githubusercontent.com/36040135/57836403-e6bbbc00-77c0-11e9-8f13-26b1dbef2633.png)
 
-##### Explorer screens
+### Examples
+##### 1)Explorer screens
 
 - Show the tree path in the breadcrumbs includes accordion header
 
@@ -58,14 +59,14 @@ More items
 
 - only Services. Services are missing hiearchy in the tree (because of performance). 
 
-**Filters**
+*** Filters**
 
 - are not a part of the hiearchy
 
 ![Screenshot from 2019-05-13 11-05-56](https://user-images.githubusercontent.com/32869456/57609432-2b501900-756f-11e9-8d01-f88a0d0dc3ec.png)
 
 
-##### Non-explorer screens
+##### 2) Non-explorer screens
 
 **Default**
 
