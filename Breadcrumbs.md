@@ -2,8 +2,8 @@ Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. I
 
 ##### Table of Contents  
 * [Design](#design)
-  * [Explorer screens](#explorer-screens)
-  * [Non-explorer screens](#non-explorer-screens)
+  * [Explorer screens](#1-explorer-screens)
+  * [Non-explorer screens](#2-non-explorer-screens)
 * [Usage](#usage)
 
 ### [Design](https://www.patternfly.org/pattern-library/navigation/breadcrumbs/)
