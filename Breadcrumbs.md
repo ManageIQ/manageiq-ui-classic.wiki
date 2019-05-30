@@ -68,7 +68,7 @@ Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. I
 
 #### 2) Non-explorer screens
 
-**Default** [deprecated]
+**Default** [deprecated image]
 	
 ![Screenshot from 2019-05-13 10-32-02](https://user-images.githubusercontent.com/32869456/57608877-2048b900-756e-11e9-970c-e2909e059098.png)
 
@@ -149,6 +149,6 @@ All variables are optional.
 
 - when the title of the shown item is missing, e.g. in edit actions. Mostly used when trees do not contain all nodes.
 
-**Schema of breadcrumbs flow**
+**Schema of breadcrumbs flow** [deprecated - needs to be updated]
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/32869456/55399118-87745600-554a-11e9-855c-2e50192818ab.png)
