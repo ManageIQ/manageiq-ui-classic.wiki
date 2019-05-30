@@ -68,11 +68,11 @@ Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. I
 
 #### 2) Non-explorer screens
 
-**Default**
+**Default** [deprecated]
 	
 ![Screenshot from 2019-05-13 10-32-02](https://user-images.githubusercontent.com/32869456/57608877-2048b900-756e-11e9-970c-e2909e059098.png)
 
-- There could be different header on the landing page, should be included in the menu part (however two controllers are using dynamic headers: hosts, clusters.)
+- There could be different header on the landing page - that is a longer version of the item in the menu. Breadcrumbs should contain the same name as in the menu - the shorter version.
 
 **Detail**
 ![Screenshot from 2019-05-16 10-20-57](https://user-images.githubusercontent.com/32869456/57838108-6303ce80-77c4-11e9-9193-5f7fc8b4f919.png)
