@@ -69,3 +69,9 @@ go to Service > Catalogs > Service Catalogs
 
 order the new catalog item
 
+
+----
+
+## dialog-user tidbits
+
+* `setDefaultValue` should be the only place to manipulate `default_value`
