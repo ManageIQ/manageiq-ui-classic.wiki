@@ -33,23 +33,24 @@ add a new method anywhere, type inline
     $evm.root['default_value'] = dialog_hash.keys
     exit MIQ_OK
 
-add a new instance in the same place,
+add a new instance in the same place,  
 value = name of the new method
 
 
 #### add a new dialog
 
-go to Automation > Automate > Customization
+go to Automation > Automate > Customization,  
+accordion Service Dialogs
 
 toolbar Configuration > Add a New Dialog
 
-add a dropdown, edit details
-  tab Field Information
-    enable Dynamic
-  tab Options
-    set entry point to the newly created instance
-    enable Show Refresh Button
-    enable Load values on init
+add a dropdown, edit details  
+  tab Field Information  
+    enable Dynamic  
+  tab Options  
+    set entry point to the newly created instance  
+    enable Show Refresh Button  
+    enable Load values on init  
     enable Multiselect
 
 
@@ -57,9 +58,9 @@ add a dropdown, edit details
 
 go to Service > Catalogs > Catalog Items
 
-add a new catalog item,
-select the newly created Dialog,
-enable Display in Catalog,
+add a new catalog item,  
+select the newly created Dialog,  
+enable Display in Catalog,  
 select a Catalog
 
 
