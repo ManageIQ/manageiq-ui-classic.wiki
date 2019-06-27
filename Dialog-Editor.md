@@ -131,7 +131,7 @@ The dialog field types are:
 - Radio Button
 - Tag Control 
 
-In case of Dropdown, the `defaul_value` can be reprented either as an array (if the Dropdown is multiselect) or a string. For multiselect dropdowns there is a method for converting the `default_value` attribute.
+In case of Dropdown, the `defaul_value` can be represented either as an array (if the Dropdown is multiselect) or a string. For multiselect dropdowns there is a method for converting the `default_value` attribute.
 
 ```javascript
 public convertValuesToArray() {
