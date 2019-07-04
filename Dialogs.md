@@ -76,3 +76,11 @@ order the new catalog item
 ## dialog-user tidbits
 
 * `setDefaultValue` should be the only place to manipulate `default_value`
+
+#### validation
+
+Validation is implemented entirely in `dialogData#validateField`,  
+exposed on DialogField controller as `.validation.{isValid,message}`,  
+exposed to DialogUser `onUpdate(data)` (`setDialogData`) as `data.validations.{isValid,messages[]}`.
+
+Called by ng-blur and changes...TODO unify
