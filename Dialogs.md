@@ -83,6 +83,20 @@ order the new catalog item
 
 Validation is implemented entirely in `dialogData#validateField`,  
 exposed on DialogField controller as `.validation.{isValid,message}`,  
-exposed to DialogUser `onUpdate(data)` (`setDialogData`) as `data.validations.{isValid,messages[]}`.
+exposed to DialogUser `onUpdate(data)` (`setDialogData`) as `data.validations.{isValid,messages[]}`,
+called from DialogField on change, from changesHappened, before updating DialogUser data,
+and from DialogUser from validateFields when saving.
 
-Called by ng-blur and changes...TODO unify
+#### field data lifetime...
+
+load & user change:
+
+```
+(...magic)
+<dialogField field="data">
+$onInit calls DialogData.setupField,
+on changes does DialogUser.updateDialogField
+(magic...)
+```
+
+dynamic update TODO
