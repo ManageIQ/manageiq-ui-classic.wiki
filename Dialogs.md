@@ -18,6 +18,9 @@ However, on the ui-components side, for most of the field types, default_value i
 
 On the ui-components side, because of the way datetime controls work, there's special logic for the date and time parts because the default_value comes in as a string (cause it's just a JSON response), and then it gets parsed and separated into a dateField and a timeField since the controls are separate.
 
+Also.. `default_value` **always comes as a string from the API**.
+Even when the automate method just does .default_value = 5.
+
 ---
 
 ## howto - run dynamic dialog during service order
