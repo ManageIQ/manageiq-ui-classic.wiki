@@ -459,13 +459,6 @@ The rules are:
 	 - Entry Point needs to be set for Dynamic elements
 	 - If the value is set as Integer, entered values must be a number
 
-
-## Demo
-
-To play with the Dialog Editor and see how the JSON object of the dialog looks like, you can run [ui-components](https://github.com/ManageIQ/ui-components) and play with the Dialog Editor at http://localhost:4000/#/dialog/editor.
-
-_The demo is not anyhow connected to a real instance and so there's no way to connect dynamic fields to Automate method_
-
 ## Workflow
 
 ### Launch the action to open Dialog Editor
@@ -526,3 +519,9 @@ After, the Dialog is saved by calling:
 ```javascript
 return API.post('/api/service_dialogs' + id, { action: action, resource: data }, { skipErrors: [400] });
 ```
+
+## Demo
+
+To play with the Dialog Editor and see how the JSON object of the dialog looks like, you can run [ui-components](https://github.com/ManageIQ/ui-components) and play with the Dialog Editor at http://localhost:4000/#/dialog/editor.
+
+_The demo is not anyhow connected to a real instance and so there's no way to connect dynamic fields to Automate method_
