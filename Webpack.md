@@ -19,3 +19,13 @@ compile the UI code + plugins:
 
 `rake yarn:clobber` - clear installed npm packages from all repos - usually needed after Fedora upgrade
 
+
+#### Plugins
+
+Webpack doesn't just compile ui-classic code, it also compiles code from all rails plugins.
+
+Specifically, `rake webpack:paths` generates a `manageiq-ui-classic/config/webpack/paths.json` containing paths to each gem with a package.json and app/javascript, and the output path to `manageiq/public`.
+
+Webpack then reads that `paths.json` file to find all the sources and output path.
+
+(You can use `rake update:print_engines` to see the list of relevant UI engines.)
