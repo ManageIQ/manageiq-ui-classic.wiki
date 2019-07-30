@@ -29,3 +29,21 @@ Specifically, `rake webpack:paths` generates a `manageiq-ui-classic/config/webpa
 Webpack then reads that `paths.json` file to find all the sources and output path.
 
 (You can use `rake update:print_engines` to see the list of relevant UI engines.)
+
+
+#### Packs
+
+Packs are just webpack entrypoints. In manageiq we have several packs:
+
+* loaded as part of `javascript_essential_dependencies`:
+   * `runtime` - just the webpack runtime
+   * `shims` - various shims to support older browsers (may go away)
+   * `vendor` - everything we use from node_modules, possibly other code shared betweeen multiple packs
+* loaded as part of `javascript_dependencies` - after essential, before old JS
+  * `manageiq-ui-classic/globals.js` - most external libraries we're using as globals
+* loaded via `javascript_common_packs`
+  * anything in ANY repo, named `app/javascript/packs/*-common.js` (ui-classic repo goes first, application-common goes first from ui-classic)
+* loaded manually via `javascript_pack_tag`
+  * anything under `app/javascript/packs/` in any repo, without the `-common.js` suffix - never loaded automatically, always needs an explicit `javascript_pack_tag` in a haml
+
+All the compiled packs end up in `manageiq/public/packs/(repo_name)/(pack_name).(hash).js`
