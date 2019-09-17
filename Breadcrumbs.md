@@ -1,10 +1,20 @@
 Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. Its logic is more clear and most of it is only in one Mixin, not scattered throughout the code.
 
-##### Table of Contents  
-* [Design](#design)
-  * [Explorer screens](#1-explorer-screens)
-  * [Non-explorer screens](#2-non-explorer-screens)
-* [Usage](#usage)
+##### Table of Contents
+- [Design](#design)
+- [Examples](#examples)
+  - [1) Explorer screens](#1-explorer-screens)
+  - [2) Non-explorer screens](#2-non-explorer-screens)
+- [Usage](#usage)
+  - [Breadcrumbs](#breadcrumbs)
+- [Structure](#structure)
+  - [Non-explorer controllers](#non-explorer-controllers)
+    - [Default list](#default-list)
+    - [Detail](#detail)
+    - [Action](#action)
+  - [Explorer controllers](#explorer-controllers)
+    - [Default + detail view](#default--detail-view)
+    - [Action](#action-1)
 
 ### [Design](https://www.patternfly.org/pattern-library/navigation/breadcrumbs/)
 - this design follows [Patternfly guidelines](https://www.patternfly.org/pattern-library/navigation/breadcrumbs/)
@@ -57,7 +67,7 @@ Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. I
 
 	![image](https://user-images.githubusercontent.com/32869456/56895268-e6b18180-6a88-11e9-8d7b-12ffbb3f889d.png)
 
-	- only Services. Services are missing hiearchy in the tree (because of performance). 
+	- only Services. Services are missing hiearchy in the tree (because of performance).
 
 	**Filters**
 
@@ -69,7 +79,7 @@ Breadcrumbs help to expose the hierarchy, not the particular clicks of a user. I
 #### 2) Non-explorer screens
 
 **Default** [deprecated image]
-	
+
 ![Screenshot from 2019-05-13 10-32-02](https://user-images.githubusercontent.com/32869456/57608877-2048b900-756e-11e9-970c-e2909e059098.png)
 
 - There could be a different header on the landing page - that is a longer version of the item in the menu. Breadcrumbs should contain the same name as in the menu - the shorter version.
@@ -91,29 +101,40 @@ More items
 ![Screenshot from 2019-05-13 10-36-01](https://user-images.githubusercontent.com/32869456/57609007-51c18480-756e-11e9-88f4-6e55698e7fb4.png)
 
 
-
 ### Usage
 
-A controller should include Breadcrumbs mixins:
+Breadcrumbs are automatically generated from information collected in the controller. To allow generating the breadcrumbs, a controller should include Breadcrumbs mixins:
 
 `include Mixins::BreadcrumbMixin`
 
-and then it has to define a new method:
+and then it has to define a new method which returns a hash with variables depended on the controller and its type.
 
-`def breadcrumbs_options`
-
-- which returns a hash with variables depended on the controller and its type:
 ```ruby
-{
-:breadcrumbs    => ..., 
-:include_record => ..., 
-:record_info    => ...,
-:record_title   => ...,
-}
+def breadcrumbs_options
+    {
+    :breadcrumbs    => ...,
+    :include_record => ...,
+    :record_info    => ...,
+    :record_title   => ...,
+    }
+end
 ```
 
-All controllers should contain:
+|option|type|default|type of controller|description|
+|:-----|:--:|:-----:|:----------------:|----------:|
+|`:breadcrumbs`|array|**required**|all|Initial sets of breadcrumbs. Should include the menu path.|
+|`:record_info`|hash|`@record`|both|Object where current shown record is stored.|
+|`:record_title`|symbol|`:name`|both|Attribute of the `:record_info` object, which will be used as a title in breadcrumbs.|
+|`:hide_title`|bool|`false`|non-explorer|Will not append `@title` to breadcrumbs.|
+|`:ancestry`|Class|`nil`|explorer|Parent class for ancestry. Used in `service` controller|
+|`:include_record`|bool|`false`|explorer|Will use `:record_info` for creating the item breadcrumb.|
+|`:not_tree`|bool|`false`|explorer|This will told the breadcrumb mixin that the controller is not explorer. It should be used in controllers used in more places which someones do not use the explorer presenter.|
+|`:disable_tree`|bool|`false`|explorer|Will disable all links in breadcrumbs.|
+|`:to_explorer`|string|`nil`|explorer|Link to the explorer page. Will be appended to the penultimate breadcrumb when `:disable_tree` is set.|
+|`:x_node`|string|`x_node`|explorer|Use custom node id instead of default `x_node`.|
+|`:hide_special_item`|bool|`false`|explorer|Will not append special items (`@tagitems`, `@politems`, etc.) to breadcrumbs|
 
+#### Breadcrumbs
 ```ruby
 {
 :breadcrumbs => [
@@ -122,33 +143,64 @@ All controllers should contain:
 }
 ```
 
-- which sets a way in the main navigation menu:
+Array of hashes which sets a way in the main navigation menu:
 
-- `:title`  - title of the breadcrumb, eg. `_('Cloud Providers)'`
-- `:url` - url, eg. `controller_url`
+Hash is consisted of:
 
-A breadcrumb can have also:
-- `:key` - using in tree views, key for the item, eg. `root`
-- `:action` - additional action for using with the key, eg. `accordion_select`
+```ruby
+{
+    :title  => _('Cloud Providers'), # Title of the breadcrumb
+    :url    => controller_url,       # URL to the controller
+    :key    => 'root',               # ID in the tree view, only explorer controllers
+}
+```
 
-#### Variables
+### Structure
 
-All variables are optional.
+#### Non-explorer controllers
 
-`:record_info => @ems`
+##### Default list
 
-- some controllers use different variables to store information about a current item. Most of them are using `@record`, which is a default variable. If not, then you have to manually set which variable is used.
+`[MENU]`
 
-`:record_title    => :key`
+ex. `Compute` > `Infrastructure` > `Hosts / Nodes`
 
-- Method which stores a title of the variable set in the record_info ( `:title = @ems.key` )
+When the title of the page is different from the last item in the main navigation, as the breadcrumb title the navigation title is used.
 
-**Explorer controllers**
+##### Detail
 
-`:include_record => true`
+`[MENU]` > `[ITEM TITLE]`
 
-- when the title of the shown item is missing, e.g. in edit actions. Mostly used when trees do not contain all nodes.
+ex. `Compute` > `Infrastructure` > `Hosts / Nodes` > `17d6ec2e-0e75-45ab-95a6-642eb41855cd (Controller) (Summary)`
 
-**Schema of breadcrumbs flow** [deprecated - needs to be updated]
+The whole title is used (with `Summary`, `Dashboard`)
 
-![Untitled Diagram](https://user-images.githubusercontent.com/32869456/55399118-87745600-554a-11e9-855c-2e50192818ab.png)
+##### Action
+
+`[MENU]` > `[ITEM TITLE]` > `[ACTION HEADER]`
+
+ex. `Compute` > `Infrastructure` > `Hosts / Nodes` > `17d6ec2e-0e75-45ab-95a6-642eb41855cd (Controller)` > `Info/Settings`
+
+Notice the item title is no without the appendix. That is correct.
+
+Breadcrumbs should not be deeper than this.
+
+#### Explorer controllers
+
+##### Default + detail view
+
+`[MENU]` > `[ACCORDION TITLE]` > `[CURRENT NODE TEXT]`
+
+ex. `Compute` > `Infrastructure` > `Virtual Machines` > `VMs & Templates` > `All VMs & Templates`
+
+Accordion title should lead to the tree's root.
+
+**! Breadcrumbs do not contain the whole tree path currently !**
+
+##### Action
+
+`[MENU]` > `[ACCORDION TITLE]` > `[CURRENT NODE TEXT]` > `[ACTION TITLE]`
+
+ex. `Compute` > `Infrastructure` > `Virtual Machines` > `VMs & Templates` > `3.9ocp` > `Editing Virtual Machine "3.9ocp"`
+
+Breadcrumbs should not be deeper than this.
