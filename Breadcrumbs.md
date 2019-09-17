@@ -132,7 +132,6 @@ end
 |`:disable_tree`|bool|`false`|explorer|Will disable all links in breadcrumbs.|
 |`:to_explorer`|string|`nil`|explorer|Link to the explorer page. Will be appended to the penultimate breadcrumb when `:disable_tree` is set.|
 |`:x_node`|string|`x_node`|explorer|Use custom node id instead of default `x_node`.|
-|`:hide_special_item`|bool|`false`|explorer|Will not append special items (`@tagitems`, `@politems`, etc.) to breadcrumbs|
 
 #### Breadcrumbs
 ```ruby
