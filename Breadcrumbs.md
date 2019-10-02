@@ -147,72 +147,59 @@ Breadcrumbs should not be deeper than this.
 ### Examples
 #### 1) Explorer screens
 
-- Show the tree path in the breadcrumbs includes accordion header
+**Default**
 
-	**Default**
+![Screenshot from 2019-10-02 13-18-24](https://user-images.githubusercontent.com/32869456/66040960-fd1ca700-e518-11e9-80ae-3702f7de7d65.png)
 
-	![Screenshot from 2019-05-13 10-30-38](https://user-images.githubusercontent.com/32869456/57608816-fa231900-756d-11e9-8b2c-fd4949dad6d5.png)
+**Detail**
 
-	**Detail**
+![Screenshot from 2019-10-02 13-18-48](https://user-images.githubusercontent.com/32869456/66040958-fc841080-e518-11e9-907e-718d14ce5dce.png)
 
-	![Screenshot from 2019-05-13 11-01-49](https://user-images.githubusercontent.com/32869456/57609122-8d5c4e80-756e-11e9-8916-9d0c9d6ae3e0.png)
+**Action**
 
-	**Detail action**
-
-	![Screenshot from 2019-05-13 10-31-16](https://user-images.githubusercontent.com/32869456/57608828-014a2700-756e-11e9-8166-8138cb4bb531.png)
-
-	**Action**
-
-	![Screenshot from 2019-05-13 11-02-40](https://user-images.githubusercontent.com/32869456/57609192-ac5ae080-756e-11e9-89a4-9da38e9daae7.png)
+![Screenshot from 2019-10-02 13-18-59](https://user-images.githubusercontent.com/32869456/66040957-fc841080-e518-11e9-8959-fbba06feb988.png)
 
 
-	**Tagging/Ownership/etc.**
-	- Show the item breadcrumb only when there is only one item
+**Tagging/Ownership/etc.**
+- Show the item breadcrumb only when there is only one item
 
-	One item
+One item
 
-	![Screenshot from 2019-05-13 11-04-37](https://user-images.githubusercontent.com/32869456/57609450-3440ea80-756f-11e9-80fb-aade39dc498b.png)
+![Screenshot from 2019-10-02 13-21-03](https://user-images.githubusercontent.com/32869456/66040956-fc841080-e518-11e9-98d2-c143a0d02198.png)
 
 
-	More items
+More items
 
-	![Screenshot from 2019-05-13 11-05-41](https://user-images.githubusercontent.com/32869456/57609454-386d0800-756f-11e9-9e7f-18e89022712c.png)
+![Screenshot from 2019-10-02 13-22-32](https://user-images.githubusercontent.com/32869456/66040954-fc841080-e518-11e9-8321-1e3ce1da30fe.png)
 
 
 
-	**Ancestry**
+**Ancestry**
 
-	![image](https://user-images.githubusercontent.com/32869456/56895268-e6b18180-6a88-11e9-8d7b-12ffbb3f889d.png)
+![image](https://user-images.githubusercontent.com/32869456/56895268-e6b18180-6a88-11e9-8d7b-12ffbb3f889d.png)
 
-	- only Services. Services are missing hiearchy in the tree (because of performance).
-
-	**Filters**
-
-	- are not a part of the hiearchy
-
-	![Screenshot from 2019-05-13 11-05-56](https://user-images.githubusercontent.com/32869456/57609432-2b501900-756f-11e9-8d01-f88a0d0dc3ec.png)
-
+- only Services. Services are missing hierarchy in the tree (because of performance).
 
 #### 2) Non-explorer screens
 
-**Default** [deprecated image]
+**Default**
 
-![Screenshot from 2019-05-13 10-32-02](https://user-images.githubusercontent.com/32869456/57608877-2048b900-756e-11e9-970c-e2909e059098.png)
+![Screenshot from 2019-10-02 13-36-07](https://user-images.githubusercontent.com/32869456/66041374-ff333580-e519-11e9-96c2-0d9440195153.png)
 
 - There could be a different header on the landing page - that is a longer version of the item in the menu. Breadcrumbs should contain the same name as in the menu - the shorter version.
 
 **Detail**
-![Screenshot from 2019-05-16 10-20-57](https://user-images.githubusercontent.com/32869456/57838108-6303ce80-77c4-11e9-9193-5f7fc8b4f919.png)
+![Screenshot from 2019-10-02 13-36-42](https://user-images.githubusercontent.com/32869456/66041373-ff333580-e519-11e9-8d6c-716826b8eca1.png)
 
 **Detail Action/Action**
 
-![Screenshot from 2019-05-13 10-32-28](https://user-images.githubusercontent.com/32869456/57608937-39516a00-756e-11e9-80b6-d7648e85e7e4.png)
+![Screenshot from 2019-10-02 13-37-03](https://user-images.githubusercontent.com/32869456/66041372-fe9a9f00-e519-11e9-9da3-ec8bb5a18cd1.png)
 
 **Tagging/Ownership/etc.**
 - Show item breadcrumb only when there is only one item
 
 One item
-![Screenshot from 2019-05-13 10-32-42](https://user-images.githubusercontent.com/32869456/57608973-4706ef80-756e-11e9-9d31-167b04afce13.png)
+![Screenshot from 2019-10-02 13-37-35](https://user-images.githubusercontent.com/32869456/66041371-fe9a9f00-e519-11e9-8580-e70e8ea44f41.png)
 
 More items
-![Screenshot from 2019-05-13 10-36-01](https://user-images.githubusercontent.com/32869456/57609007-51c18480-756e-11e9-88f4-6e55698e7fb4.png)
+![Screenshot from 2019-10-02 13-38-40](https://user-images.githubusercontent.com/32869456/66041370-fe9a9f00-e519-11e9-82d9-39ec6df5c89e.png)
