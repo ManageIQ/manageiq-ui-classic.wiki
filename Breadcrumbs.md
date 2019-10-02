@@ -162,9 +162,9 @@ Non-explorer controllers should have this structure:
 
 `show_list` > `show` > `action`
 
-- On `show_list` the title is not appended, because the title from the menu path is used
-- On `show` the `:record_info` is not use by default, because the `@title` of the page serves as a title in the last breadcrumb
-- On `action` the `:record_info` is used to generate item breadcrumb and `@title` is used as a action breadcrumb
+- On `show_list` the title is not appended, because the title from the menu path is used.
+- On `show` the `:record_info` is not use by default, because the `@title` of the page serves as a title in the last breadcrumb.
+- On `action` the `:record_info` is used to generate item breadcrumb and `@title` is used as a action breadcrumb.
 
 ##### Default list
 
@@ -209,5 +209,11 @@ Accordion title should lead to the tree's root.
 `[MENU]` > `[ACCORDION TITLE]` > `[CURRENT NODE TEXT]` > `[ACTION TITLE]`
 
 ex. `Compute` > `Infrastructure` > `Virtual Machines` > `VMs & Templates` > `3.9ocp` > `Editing Virtual Machine "3.9ocp"`
+
+As a `action title` it used either of (sorted by the highest priority):
+- `right_cell_text` as a local variable provided to breadcrumbs template (if you provide it in `replace_right_cell` method)
+- `@title_for_breadcrumbs` (non standard use)
+- `@right_cell_text` (standard use)
+- `@title` (explorer controller switched to non-explorer)
 
 Breadcrumbs should not be deeper than this.
