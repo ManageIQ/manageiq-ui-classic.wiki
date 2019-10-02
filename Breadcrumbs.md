@@ -125,9 +125,9 @@ end
 |`:breadcrumbs`|array|**required**|all|Initial sets of breadcrumbs. Should include the menu path.|
 |`:record_info`|hash|`@record`|both|Object where current shown record is stored.|
 |`:record_title`|symbol|`:name`|both|Attribute of the `:record_info` object, which will be used as a title in breadcrumbs.|
+|`:include_record`|bool|`false`|both|Will use `:record_info` for creating the item breadcrumb.|
 |`:hide_title`|bool|`false`|non-explorer|Will not append `@title` to breadcrumbs.|
 |`:ancestry`|Class|`nil`|explorer|Parent class for ancestry. Used in `service` controller|
-|`:include_record`|bool|`false`|explorer|Will use `:record_info` for creating the item breadcrumb.|
 |`:not_tree`|bool|`false`|explorer|This will told the breadcrumb mixin that the controller is not explorer. It should be used in controllers used in more places which someones do not use the explorer presenter.|
 |`:disable_tree`|bool|`false`|explorer|Will disable all links in breadcrumbs.|
 |`:to_explorer`|string|`nil`|explorer|Link to the explorer page. Will be appended to the penultimate breadcrumb when `:disable_tree` is set.|
@@ -157,6 +157,14 @@ Hash is consisted of:
 ### Structure
 
 #### Non-explorer controllers
+
+Non-explorer controllers should have this structure:
+
+`show_list` > `show` > `action`
+
+- On `show_list` the title is not appended, because the title from the menu path is used
+- On `show` the `:record_info` is not use by default, because the `@title` of the page serves as a title in the last breadcrumb
+- On `action` the `:record_info` is used to generate item breadcrumb and `@title` is used as a action breadcrumb
 
 ##### Default list
 
