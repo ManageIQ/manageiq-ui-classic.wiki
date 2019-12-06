@@ -1,6 +1,8 @@
 This is a draft document detailing our Javascript style guidelines for ManageIQ and SUI.
 For history, see https://github.com/ManageIQ/manageiq/issues/8781 and https://github.com/ManageIQ/manageiq-ui-classic/issues/5045.
 
+Do note that this document currently predates es6 support in manageiq, and thus only deals with es5.
+(Quick note re es6: please always prefer `(x) => x`, *not* `x => x` when using arrow functions, for consistency with the 0 or 2+ arguments variant.)
 
 ## formatting
 ### indentation
