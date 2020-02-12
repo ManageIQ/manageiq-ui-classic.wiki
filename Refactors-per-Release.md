@@ -2,8 +2,10 @@ Turns out I have no idea which refactorings have landed in which releases, tryin
 
 | component | hammer | ivanchuk | jansa/master | PR |
 |-|-|-|-|-|
-| GTL | ? | ? | ? | ? |
+| GTL | angular | angular | **angular** | ? |
 | Toolbars | ? | ? | ? | ? |
-| Tagging | ? | ? | ? | ? |
-| Expression Editor | ? | ? | ? | ? |
-| Menu | ? | ? | ? | ? |
+| Tagging | old | react | react | https://github.com/ManageIQ/manageiq-ui-classic/pull/3570 |
+| Expression Editor | old | old | **old** | ? |
+| Menu | ? | ? | new | ? |
+| Notifications | ? | ? | .. | ? |
+| packages | npm done, external via asset pipeline | most external via webpack | **most** external via webpack (patternfly and what?) | (too many) |
