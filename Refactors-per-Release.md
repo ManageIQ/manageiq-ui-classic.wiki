@@ -4,7 +4,7 @@ Turns out I have no idea which refactorings have landed in which releases, tryin
 |-|-|-|-|-|
 | GTL | angular | angular | **angular** | ? |
 | Toolbars | ? | ? | ? | ? |
-| Tagging | old | react | react | https://github.com/ManageIQ/manageiq-ui-classic/pull/3570 |
+| Tagging | old | react | react | ManageIQ/manageiq-ui-classic#3570 |
 | Expression Editor | old | old | **old** | ? |
 | Menu | ? | ? | new | ? |
 | Notifications | ? | ? | .. | ? |
