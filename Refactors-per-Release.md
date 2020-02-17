@@ -4,8 +4,8 @@ Turns out I have no idea which refactorings have landed in which releases, tryin
 |-|-|-|-|-|
 | GTL | angular | angular | **angular** | ? |
 | Toolbars | ? | ? | ? | ? |
-| Tagging | old | react | react | [ManageIQ/manageiq-ui-classic#3570](https://github.com/ManageIQ/manageiq-ui-classic/pull/3570) |
+| Tagging | old | react | react | [#3570](https://github.com/ManageIQ/manageiq-ui-classic/pull/3570) |
 | Expression Editor | old | old | **old** | ? |
 | Menu | ? | ? | new | ? |
-| Notifications | angular | angular | react | https://github.com/ManageIQ/manageiq-ui-classic/pull/6644 |
+| Notifications | angular | angular | react | [#6644](https://github.com/ManageIQ/manageiq-ui-classic/pull/6644) |
 | packages | npm done, external via asset pipeline | most external via webpack | **most** external via webpack (patternfly and what?) | (too many) |
