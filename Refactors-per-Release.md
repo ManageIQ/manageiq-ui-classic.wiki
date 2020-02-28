@@ -3,7 +3,7 @@ Turns out I have no idea which refactorings have landed in which releases, tryin
 | component | hammer | ivanchuk | jansa/master | PR |
 |-|-|-|-|-|
 | GTL | angular | angular | **angular** | ? |
-| Toolbars | ? | ? | ? | ? |
+| Toolbars | angular | angular | react | [#5997](https://github.com/ManageIQ/manageiq-ui-classic/pull/5997) (angular since euwe [core#9753](https://github.com/ManageIQ/manageiq/pull/9753)) |
 | Tagging | old | react | react | [#3570](https://github.com/ManageIQ/manageiq-ui-classic/pull/3570) |
 | Expression Editor | old | old | **old** | ? |
 | Menu | rails | rails | react | [#5854](https://github.com/ManageIQ/manageiq-ui-classic/pull/5854) (+[#6197](https://github.com/ManageIQ/manageiq-ui-classic/pull/6197) & [#6463](https://github.com/ManageIQ/manageiq-ui-classic/pull/6463)) |
