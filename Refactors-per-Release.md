@@ -6,6 +6,6 @@ Turns out I have no idea which refactorings have landed in which releases, tryin
 | Toolbars | ? | ? | ? | ? |
 | Tagging | old | react | react | [#3570](https://github.com/ManageIQ/manageiq-ui-classic/pull/3570) |
 | Expression Editor | old | old | **old** | ? |
-| Menu | ? | ? | new | ? |
+| Menu | rails | rails | react | [#5854](https://github.com/ManageIQ/manageiq-ui-classic/pull/5854) (+[#6197](https://github.com/ManageIQ/manageiq-ui-classic/pull/6197) & [#6463](https://github.com/ManageIQ/manageiq-ui-classic/pull/6463)) |
 | Notifications | angular | angular | react | [#6644](https://github.com/ManageIQ/manageiq-ui-classic/pull/6644) |
 | packages | npm done, external via asset pipeline | most external via webpack | **most** external via webpack (patternfly and what?) | (too many) |
