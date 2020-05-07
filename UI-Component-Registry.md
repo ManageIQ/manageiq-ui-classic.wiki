@@ -40,6 +40,13 @@ const OtherComponent = ManageIQ.components.getReact('menu.MainMenu');
 return <OtherComponent {...props} />
 ```
 
+#### other ways
+
+The toolbars use the component registry for UI modals - see https://github.com/ManageIQ/guides/blob/master/ui/provider_plugin.md#extending-the-toolbars for an example,
+`:component_name` is from the registry.
+
+It should be possible to render from angular, by getting the component and calling `React.render` on a `.ng-non-bindable` angular element.
+
 
 ### Overriding a component
 
