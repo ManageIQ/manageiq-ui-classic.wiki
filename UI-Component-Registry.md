@@ -15,6 +15,8 @@ The name is an arbitrary string, try to keep a `package.Name` syntax, where `pac
 
 The component can be any react component.
 
+(`ManageIQ` is a javascript global.)
+
 
 ### Using a component
 
