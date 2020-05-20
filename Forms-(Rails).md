@@ -3,10 +3,6 @@ For other kinds of forms, go to [Forms (kinds)](Forms-(kinds))
 
 ---
 
-(TODO: similar style to the rest)
-(currently just taken from https://github.com/ManageIQ/guides/blob/master/ui/forms.md , without the intro and the angular bits)
-(TODO2: replace the forms guide with this wiki)
-
 ### Stage 1 - the Rails way
 
 #### characteristics
