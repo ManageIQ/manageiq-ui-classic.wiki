@@ -76,3 +76,5 @@ Typically, the process is:
 * merger does a master npm release + corresponding ui-classic & ui-service PRs
 * Satoe backports the PR
 * merger does a branch npm release + corresponding ui-classic & ui-service PRs for that branch
+
+Scripts exists to create the ui-classic & ui-service PRs given branch name and released version: [jansa](https://github.com/himdel/dotfiles/blob/master/ManageIQ/backport-ui-components.jansa), [master](https://github.com/himdel/dotfiles/blob/master/ManageIQ/backport-ui-components.master), depend on [release-log](https://github.com/himdel/dotfiles/blob/master/bin/release-log.pl) to list merges since the last release.
