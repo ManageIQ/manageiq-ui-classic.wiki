@@ -73,4 +73,4 @@ Typically, the process is:
 * merger merges the PR
 * merger does a master npm release + corresponding ui-classic & ui-service PRs
 * Satoe backports the PR
-* merger does a branch npm release + corresponding ui-classic & ui-service PRs
+* merger does a branch npm release + corresponding ui-classic & ui-service PRs for that branch
