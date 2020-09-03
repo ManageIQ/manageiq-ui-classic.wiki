@@ -46,6 +46,8 @@ You may need to `rm -rf node_modules` and `yarn` again after any Node.js version
 
 Caution: don't `rm -rf node_modules` in ui-classic while having a component repository linked in. If you don't unlink first, that rm may remove your checked out repository.
 
+`webpack --watch` may not pick up on `yarn run build` finishing sometimes, when that happens, `touch app/javascript/packs/globals.js` in ui-classic will trigger it.
+
 
 ### Releases
 
