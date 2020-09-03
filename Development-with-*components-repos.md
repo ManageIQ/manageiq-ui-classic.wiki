@@ -48,6 +48,8 @@ Caution: don't `rm -rf node_modules` in ui-classic while having a component repo
 
 `webpack --watch` may not pick up on `yarn run build` finishing sometimes, when that happens, `touch app/javascript/packs/globals.js` in ui-classic will trigger it.
 
+`ls -l node_modules/@manageiq` in ui-classic should tell you whether you're actually using the links, or folders (and therefore npm versions)
+
 
 ### Releases
 
