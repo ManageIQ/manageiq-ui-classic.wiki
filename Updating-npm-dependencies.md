@@ -1,4 +1,4 @@
-ManageIQ has 2 UIs: manageiq-ui-classic and manageiq-ui-service, an appliance has both.
+ManageIQ has 2 UIs: manageiq-ui-classic and manageiq-ui-service, an appliance has both.  
 manageiq-ui-classic can use other rails engines as UI plugins, with their own dependencies.
 
 In manageiq (any version), `bin/rake update:print_engines` gives a list of all repos with `package.json`, except for http://github.com/ManageIQ/manageiq-ui-service which also has to be included - all of those can have vulnerable npm dependencies.
@@ -16,7 +16,7 @@ In manageiq (any version), `bin/rake update:print_engines` gives a list of all r
     * clone under `plugins/`
     * check out the right branch inside (have a [shortcut](https://github.com/himdel/dotfiles/blob/master/bin/git-up) to do that)
     * run `yarn`
-  * optional: create spec/ symlink and override_gem entries according to normal development instructions for each
+  * optional: create spec/ symlink and override_gem entries according to normal development instructions for each, add (per-branch) databases, run bin/setup
 
 
 ### Finding all versions of a package in a release:
@@ -60,3 +60,5 @@ done
 ```
 
 To make a fix in all the repositories.
+
+If any commands are missing, [bfs](https://github.com/tavianator/bfs), [jq](https://github.com/stedolan/jq), [hub](https://hub.github.com/), [git branch-name](https://github.com/himdel/dotfiles/blob/master/.gitconfig#L17), [git up](https://github.com/himdel/dotfiles/blob/master/bin/git-up), [yarn](https://classic.yarnpkg.com/en/docs/install/).
